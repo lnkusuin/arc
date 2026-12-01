@@ -38,9 +38,9 @@
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
 "@rollup/rollup-linux-x64-gnu@^4.18.0":
-  version "4.68.2"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.68.2.tgz#50c8b2644f4f135c53fb0ab02a50d2481f27a5e1"
-  integrity sha512-3Btp4Lca/WzsmbaKu9Lh9d/XwyRDIegd/5khRBusHGw/Ll6SoF5Shn63OrjPdkLcpNi2PGDApXzNmxriRxGYjA==
+  version "4.69.2"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.69.2.tgz#e5125a72007eda1aa4b27ad09f2d80d029ed1d60"
+  integrity sha512-f6r8/c2UkIDBKlw5qutZRjLMIlsBdb8auSvZODyG7+DX4dG8abi91IqnGxntj0K0PJTjLk1y6Z0An3noMOF7dw==
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.7"
@@ -335,9 +335,9 @@ concat-map@0.0.1:
   integrity sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==
 
 contentful-management@^12.0.0:
-  version "12.21.0"
-  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.0.tgz#070b2119bf0ca3b87197c9b2ca00a7ac1650d09c"
-  integrity sha512-Aljmk05bY7YDGRY5vYjVHK/KnWQms/hFhZ8mEFmD91yy6Rqteb2pBFLuwWuqC9Jn0qQIuc0S9cGd1VvnCIgSSQ==
+  version "12.21.1"
+  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.1.tgz#d84e661aa87ccf1bda7c7ac1e619922fb73d0408"
+  integrity sha512-iDgKe5JU4DlscgoRub9Y/IG3q4YMungMohOd/jIFDSc1w3tt9+dXFcBaaeRzHtBTlIbvvb09ZVx3X+zjFZ+IMw==
   dependencies:
     "@contentful/rich-text-types" "^17.0.0"
     axios "^1.15.0"
@@ -496,9 +496,9 @@ fast-copy@^3.0.2:
   integrity sha512-IuCOCDFM1F/s4LtG7Bjr3yUUwPHybyhqN74xk2cMYoP51vVeErMy8+6HGFchi/+45lW8uzhs6lBeEqks2GWt6A==
 
 fast-copy@^4.0.0:
-  version "4.3.1"
-  resolved "https://registry.yarnpkg.com/fast-copy/-/fast-copy-4.3.1.tgz#7ba6022c1827a50a5f8f968d1d99bba2c7b6921e"
-  integrity sha512-CRzQaTFOFUs6PuhsAq7lk9Zqr995soJBcFNZlfJS/5keTSl1awREV9dZW4xS2nX4pWbhIIR0xp4h+J8PQxCkvg==
+  version "4.3.4"
+  resolved "https://registry.yarnpkg.com/fast-copy/-/fast-copy-4.3.4.tgz#8bf06b584acfca9ddbaa95664a4c3a42c0224f48"
+  integrity sha512-o+7Dj5GG97OeQdPAVAo9EQE3O8YmRqUjCg0iqk9P2xH3IXI7rQPRyanWdoqK1QIzGje1oKF+kQudEStF93atyw==
 
 follow-redirects@^1.16.2:
   version "1.16.3"
@@ -738,9 +738,9 @@ noms@0.0.0:
     readable-stream "~1.0.31"
 
 object-inspect@^1.13.3, object-inspect@^1.13.4:
-  version "1.13.4"
-  resolved "https://registry.yarnpkg.com/object-inspect/-/object-inspect-1.13.4.tgz#8375265e21bc20d0fa582c22e1b13485d6e00213"
-  integrity sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew==
+  version "1.14.0"
+  resolved "https://registry.yarnpkg.com/object-inspect/-/object-inspect-1.14.0.tgz#8d373f7293f9d0ba656de41bdb7a55992255af46"
+  integrity sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ==
 
 once@^1.3.0:
   version "1.4.0"
