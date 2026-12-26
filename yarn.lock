@@ -567,12 +567,12 @@ get-proto@^1.0.1:
     es-object-atoms "^1.0.0"
 
 glob@^15.0.0:
-  version "15.0.14"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.14.tgz#334db03dabc19aad2046b582de9b3302373c2223"
-  integrity sha512-JkjkvDiWnQ5FkEJrS8ttopgKak3MZMshiBVQBEEiisSdiw1bcE8rGmAz/WkfLXNU9XljJwpWyqvZQIlyg5YTgw==
+  version "15.0.15"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.15.tgz#04196c3bb5046373f195d47bf348ff5f7904e4fe"
+  integrity sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==
   dependencies:
-    minimatch "^11.0.26"
-    path-scurry "^4.1.5"
+    minimatch "^11.0.27"
+    path-scurry "^4.1.6"
 
 glob@^7.0.5:
   version "7.1.7"
@@ -696,7 +696,7 @@ mime-types@^2.1.35:
   dependencies:
     mime-db "1.52.0"
 
-minimatch@^11.0.26:
+minimatch@^11.0.27:
   version "11.0.27"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.27.tgz#c7c1fc72b56474127b5fb64683ef9ec6e4777c13"
   integrity sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==
@@ -763,10 +763,10 @@ path-key@^3.1.0:
   resolved "https://registry.yarnpkg.com/path-key/-/path-key-3.1.1.tgz#581f6ade658cbba65a0d3380de7753295054f375"
   integrity sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==
 
-path-scurry@^4.1.5:
-  version "4.1.5"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.5.tgz#a8b194769cdf3a7e36dc5f1de9c0f80936fcb2aa"
-  integrity sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==
+path-scurry@^4.1.6:
+  version "4.1.6"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.6.tgz#4b700120e5b8e63709e40f8620cab23d3835ed42"
+  integrity sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==
 
 process-nextick-args@~2.0.0:
   version "2.0.1"
